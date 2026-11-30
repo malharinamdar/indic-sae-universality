@@ -1,6 +1,13 @@
+# statistics from stored outputs (reproduce_stats.sh, diagnostic_sims.py)
+numpy
+scipy
+
+# full pipeline (GPU)
 torch>=2.2
 transformers>=4.40
 tokenizers>=0.19
-numpy
-scipy
+huggingface_hub
 matplotlib
+
+# optional checks: nnsight (nnsight_check.py);
+# scikit-learn and sentence-transformers (corpus_audit.py)

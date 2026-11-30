@@ -32,12 +32,19 @@ def main():
     ap.add_argument("--b", required=True)
     ap.add_argument("--label", default="pair")
     ap.add_argument("--perms", type=int, default=5000)
+    ap.add_argument("--exclude-with", nargs="*", default=[],
+                    help="drop the concepts shared by all of these signature files "
+                         "(e.g. the Hindi pair's set, leaving the other 70 concepts)")
     args = ap.parse_args()
 
     A = np.load(_resolve(args.a), allow_pickle=True)
     B = np.load(_resolve(args.b), allow_pickle=True)
     ida, idb = list(A["concept_ids"]), list(B["concept_ids"])
     common = sorted(set(ida) & set(idb))
+    if args.exclude_with:
+        drop = set.intersection(*[set(np.load(_resolve(f), allow_pickle=True)["concept_ids"])
+                                  for f in args.exclude_with])
+        common = [c for c in common if c not in drop]
     if len(common) < 10:
         print(f"[rsa] only {len(common)} shared concepts — too few to test.")
         return
@@ -66,9 +73,11 @@ def main():
 
     out = os.path.join(C.SAE_CKPT_DIR, f"rsa_{args.label}.json")
     import json
-    json.dump({"label": args.label, "n_concepts": n, "rho": float(rho),
-               "null_mean": float(null.mean()), "null_sd": float(null.std()),
-               "p": p}, open(out, "w"), indent=2)
+    rec = {"label": args.label, "n_concepts": n, "rho": float(rho),
+           "null_mean": float(null.mean()), "null_sd": float(null.std()), "p": p}
+    if args.exclude_with:
+        rec["exclude_with"] = args.exclude_with
+    json.dump(rec, open(out, "w"), indent=2)
     print(f"[rsa] saved -> {out}")
 
 

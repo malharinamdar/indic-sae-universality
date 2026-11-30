@@ -2,7 +2,7 @@
 on-disk fp16 memmap, dropping each window's first position.
 
   python extract_real.py --model hindi_54M --layer 3 --target-tokens 25000000 \
-         --shuffle-stories --shuffle-seed 101 --hf-cache /workspace/cache
+         --shuffle-stories --shuffle-seed 101 --hf-cache $HF_CACHE
 
 Outputs -> ARTIFACT_DIR/real/<model>_layer<L>/ (acts.f16, toks.i32, meta.json)
 """

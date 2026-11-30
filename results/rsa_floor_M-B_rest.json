@@ -1,0 +1,12 @@
+{
+  "label": "floor_M-B_rest",
+  "n_concepts": 70,
+  "rho": 0.46127382142477225,
+  "null_mean": 5.691775786864817e-06,
+  "null_sd": 0.11013873995577862,
+  "p": 0.0001999600079984003,
+  "exclude_with": [
+    "concept_sig_hindi.npz",
+    "concept_sig_random_hindi.npz"
+  ]
+}

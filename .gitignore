@@ -1,8 +1,14 @@
 __pycache__/
 *.pyc
 .DS_Store
+.venv/
+venv/
+
+# large or regenerated outputs
 artifacts/
 checkpoints/
+checkpoints_sae/
+reproduced/
+hf_cache/
 *.f16
 *.i32
-hf_cache/

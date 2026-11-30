@@ -1,0 +1,12 @@
+{
+  "label": "M-B_rest",
+  "n_concepts": 70,
+  "rho": 0.1965260862350059,
+  "null_mean": 0.0003774464235101174,
+  "null_sd": 0.05940939003366588,
+  "p": 0.0009998000399920016,
+  "exclude_with": [
+    "concept_sig_hindi.npz",
+    "concept_sig_random_hindi.npz"
+  ]
+}

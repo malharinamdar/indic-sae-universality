@@ -4,7 +4,7 @@ Within-language FIRST vs REST via concept-frequency stability, a classifier
 two-sample test (C2ST), and a topic-histogram shift; optional cross-lingual
 positional-excess check. Needs only the raw datasets + a sentence embedder.
 
-  python corpus_audit.py --langs hindi marathi bengali --hf-cache /workspace/cache
+  python corpus_audit.py --langs hindi marathi bengali --hf-cache $HF_CACHE
 """
 import argparse
 import itertools
@@ -144,7 +144,7 @@ def main():
     ap.add_argument("--embedder", default="sentence-transformers/LaBSE")
     ap.add_argument("--k-topics", type=int, default=50)
     ap.add_argument("--lex-dir", default="lexicons")
-    ap.add_argument("--hf-cache", default="/workspace/cache")
+    ap.add_argument("--hf-cache", default=None, help="where to download raw data files")
     ap.add_argument("--seed", type=int, default=0)
     ap.add_argument("--cross-lingual", action="store_true",
                     help="also run the secondary positional-excess test")
