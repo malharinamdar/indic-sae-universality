@@ -1,10 +1,8 @@
 # Real or Illusory? Stress-Testing Sparse-Feature Universality and the Matryoshka Hierarchy in Monolingual Indic Small Language Models
 
-**Malhar Inamdar** · Pune Institute of Computer Technology
+*UniReps 2026: 4th Workshop on Unifying Representations in Neural Models - NeurIPS Satellit event, Paris*
 
-*UniReps 2026: 4th Workshop on Unifying Representations in Neural Models*
-
-Code, seeds and stored outputs for the paper. Every RSA, permutation and bootstrap statistic in the paper can be regenerated on a CPU from the files in [`results/`](results/).
+Code, seeds and stored outputs for the paper.
 
 ## Overview
 
@@ -92,19 +90,6 @@ python download_checkpoints.py
 ```
 
 SAE checkpoints are not stored in this repository; they retrain from the pinned seeds. [`RUNBOOK.md`](RUNBOOK.md) lists every command, in order. The full run takes about 8 GPU-hours on one A40.
-
-## Seeds
-
-| What | Seed |
-|---|---|
-| Story sampling, shared by a language's trained and untrained models | Hindi 101, Marathi 202, Bengali 303 |
-| Untrained models, floor A | Hindi 1, Marathi 2, Bengali 3 |
-| Untrained models, floor B | Hindi 4, Marathi 6, Bengali 5 |
-| SAE training | 0 (seed 1 for the second SAE on Hindi, used for the ceiling) |
-| Occurrence subsampling (60 per concept) | 0 (seed 1 for the second ceiling) |
-| Permutation test / bootstrap | 0 (5,000 shuffles / 10,000 paired resamples) |
-
-Each `results/meta_*.json` records the sampling seed and the SHA-256 of the source checkpoint. As noted in Appendix H, the floor-B Marathi model was regenerated after the provenance audit.
 
 ## Citation
 
