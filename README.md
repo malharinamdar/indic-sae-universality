@@ -1,6 +1,6 @@
 # Real or Illusory? Stress-Testing Sparse-Feature Universality and the Matryoshka Hierarchy in Monolingual Indic Small Language Models
 
-*UniReps 2026: 4th Workshop on Unifying Representations in Neural Models - NeurIPS Satellit event, Paris*
+*UniReps 2026: 4th Workshop on Unifying Representations in Neural Models - NeurIPS Satellite event, Paris*
 
 Code, seeds and stored outputs for the paper.
 
