@@ -1,0 +1,22 @@
+# Wave 2 (21 jobs): floor draws f-j (-> 10 PyTorch-init draws per language) + 2 more nanoGPT-init draws.
+random_marathi_f
+random_bengali_f
+random_hindi_f
+random_marathi_g
+random_bengali_g
+random_hindi_g
+random_marathi_h
+random_bengali_h
+random_hindi_h
+random_marathi_i
+random_bengali_i
+random_hindi_i
+random_marathi_j
+random_bengali_j
+random_hindi_j
+random_marathi_ngb
+random_bengali_ngb
+random_hindi_ngb
+random_marathi_ngc
+random_bengali_ngc
+random_hindi_ngc

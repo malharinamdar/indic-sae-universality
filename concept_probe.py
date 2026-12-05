@@ -27,8 +27,26 @@ def load_concepts(lex_dir):
     mr = json.load(open(os.path.join(lex_dir, "marathi_prompt-elements.json")))["nouns"]
     bn = json.load(open(os.path.join(lex_dir, "bangla_prompt-elements.json")))["nouns"]
     himap = json.load(open(os.path.join(lex_dir, "hindi_lex_map.json")))
+    manifest = os.path.join(lex_dir, "noun_alignment.json")
+    if os.path.isfile(manifest):
+        with open(manifest, encoding="utf-8") as source:
+            rows = json.load(source)["rows"]
+        result = []
+        seen = set()
+        for row in rows:
+            cid = row["id"]
+            if cid in seen or not 0 <= cid < len(mr) or row["marathi"] != mr[cid]:
+                raise ValueError(f"Stale or duplicate concept ID {cid} in {manifest}")
+            words = {lang: row[lang] for lang in ("marathi", "bengali", "hindi") if lang in row}
+            if ("bengali" in words and words["bengali"] not in bn) or words.get("hindi") != himap.get(mr[cid]):
+                raise ValueError(f"Lexicon mismatch at concept ID {cid} in {manifest}")
+            seen.add(cid)
+            result.append((cid, words))
+        return result
+    if len(mr) != len(bn):
+        raise ValueError("Unequal noun lists require an explicit noun_alignment.json")
     concepts = []
-    for i in range(min(len(mr), len(bn))):
+    for i in range(len(mr)):
         words = {"marathi": mr[i], "bengali": bn[i]}
         if mr[i] in himap:
             words["hindi"] = himap[mr[i]]

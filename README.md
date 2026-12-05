@@ -1,5 +1,7 @@
 # Real or Illusory? Stress-Testing Sparse-Feature Universality and the Matryoshka Hierarchy in Monolingual Indic Small Language Models
 
+**December alignment correction.** The historical table below uses a positional join across unequal Marathi and Bengali noun lists. Use the [alignment correction and revised analyses](camera_ready/README.md) for comparisons involving Bengali. The original snapshot remains reproducible at commit 628ccf5. [Checkpoint and signature release](https://huggingface.co/malharinamdar/indic-sae-universality).
+
 *UniReps 2026: 4th Workshop on Unifying Representations in Neural Models - NeurIPS Satellite event, Paris*
 
 Code, seeds and stored outputs for the paper.
