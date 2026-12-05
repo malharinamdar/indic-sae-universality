@@ -1,0 +1,1147 @@
+{
+  "policy": "Bengali source indices 0–172. The shifted tail is excluded. Hindi and Marathi keep all eligible source IDs.",
+  "rows": [
+    {
+      "id": 0,
+      "marathi": "पुस्तक",
+      "hindi": "किताब",
+      "bengali": "বই"
+    },
+    {
+      "id": 1,
+      "marathi": "फुल",
+      "hindi": "फूल",
+      "bengali": "ফুল"
+    },
+    {
+      "id": 2,
+      "marathi": "तारा",
+      "hindi": "तारा",
+      "bengali": "তারা"
+    },
+    {
+      "id": 3,
+      "marathi": "मेघ",
+      "hindi": "बादल",
+      "bengali": "মেঘ"
+    },
+    {
+      "id": 4,
+      "marathi": "इंद्रधनुष्य",
+      "hindi": "इंद्रधनुष",
+      "bengali": "রংধনু"
+    },
+    {
+      "id": 5,
+      "marathi": "मित्र",
+      "hindi": "दोस्त",
+      "bengali": "বন্ধু"
+    },
+    {
+      "id": 6,
+      "marathi": "परी",
+      "hindi": "परी",
+      "bengali": "পরী"
+    },
+    {
+      "id": 7,
+      "marathi": "फुगा",
+      "hindi": "गुब्बारा",
+      "bengali": "বেলুন"
+    },
+    {
+      "id": 8,
+      "marathi": "सूर",
+      "bengali": "সুর"
+    },
+    {
+      "id": 9,
+      "marathi": "जादू",
+      "hindi": "जादू",
+      "bengali": "যাদু"
+    },
+    {
+      "id": 10,
+      "marathi": "कोडे",
+      "hindi": "पहेली",
+      "bengali": "প্রহেলিকা"
+    },
+    {
+      "id": 11,
+      "marathi": "पहाट",
+      "hindi": "भोर",
+      "bengali": "ভোর"
+    },
+    {
+      "id": 12,
+      "marathi": "हसू",
+      "hindi": "मुस्कान",
+      "bengali": "হাসি"
+    },
+    {
+      "id": 13,
+      "marathi": "हत्ती",
+      "hindi": "हाथी",
+      "bengali": "হাতি"
+    },
+    {
+      "id": 14,
+      "marathi": "फुलपाखरू",
+      "hindi": "तितली",
+      "bengali": "প্রজাপতি"
+    },
+    {
+      "id": 15,
+      "marathi": "पक्षी",
+      "hindi": "पक्षी",
+      "bengali": "পাখি"
+    },
+    {
+      "id": 16,
+      "marathi": "खेळ",
+      "hindi": "खेल",
+      "bengali": "খেলা"
+    },
+    {
+      "id": 17,
+      "marathi": "प्रकाश",
+      "hindi": "प्रकाश",
+      "bengali": "আলো"
+    },
+    {
+      "id": 18,
+      "marathi": "चित्र",
+      "hindi": "चित्र",
+      "bengali": "ছবি"
+    },
+    {
+      "id": 19,
+      "marathi": "काजवा",
+      "hindi": "जुगनू",
+      "bengali": "জোনাকি"
+    },
+    {
+      "id": 20,
+      "marathi": "जंगल",
+      "hindi": "जंगल",
+      "bengali": "বন"
+    },
+    {
+      "id": 21,
+      "marathi": "नदी",
+      "hindi": "नदी",
+      "bengali": "নদী"
+    },
+    {
+      "id": 22,
+      "marathi": "होडी",
+      "hindi": "नाव",
+      "bengali": "নৌকা"
+    },
+    {
+      "id": 23,
+      "marathi": "डोंगर",
+      "hindi": "पहाड़",
+      "bengali": "পাহাড়"
+    },
+    {
+      "id": 24,
+      "marathi": "कल्पना",
+      "hindi": "कल्पना",
+      "bengali": "কল্পনা"
+    },
+    {
+      "id": 25,
+      "marathi": "डिझाइन",
+      "bengali": "নকশা"
+    },
+    {
+      "id": 26,
+      "marathi": "ससा",
+      "hindi": "खरगोश",
+      "bengali": "খরগোশ"
+    },
+    {
+      "id": 27,
+      "marathi": "सिंह",
+      "hindi": "शेर",
+      "bengali": "সিংহ"
+    },
+    {
+      "id": 28,
+      "marathi": "राजा",
+      "hindi": "राजा",
+      "bengali": "রাজা"
+    },
+    {
+      "id": 29,
+      "marathi": "राणी",
+      "hindi": "रानी",
+      "bengali": "রানী"
+    },
+    {
+      "id": 30,
+      "marathi": "चांद",
+      "hindi": "चाँद",
+      "bengali": "চাঁদ"
+    },
+    {
+      "id": 31,
+      "marathi": "सूर्य",
+      "hindi": "सूरज",
+      "bengali": "সূর্য"
+    },
+    {
+      "id": 32,
+      "marathi": "आकाश",
+      "hindi": "आकाश",
+      "bengali": "আকাশ"
+    },
+    {
+      "id": 33,
+      "marathi": "रूपकथा",
+      "hindi": "परीकथा",
+      "bengali": "রূপকথা"
+    },
+    {
+      "id": 34,
+      "marathi": "करामत",
+      "bengali": "ভেল্কি"
+    },
+    {
+      "id": 35,
+      "marathi": "छत्री",
+      "hindi": "छाता",
+      "bengali": "ছাতা"
+    },
+    {
+      "id": 36,
+      "marathi": "उत्सुकता",
+      "hindi": "उत्सुकता",
+      "bengali": "কৌতূহল"
+    },
+    {
+      "id": 37,
+      "marathi": "शोध",
+      "hindi": "खोज",
+      "bengali": "আবিষ্কার"
+    },
+    {
+      "id": 38,
+      "marathi": "जादूगर",
+      "hindi": "जादूगर",
+      "bengali": "জাদুকর"
+    },
+    {
+      "id": 39,
+      "marathi": "राजपुत्र",
+      "hindi": "राजकुमार",
+      "bengali": "রাজপুত্র"
+    },
+    {
+      "id": 40,
+      "marathi": "राजकन्या",
+      "hindi": "राजकुमारी",
+      "bengali": "রাজকন্যা"
+    },
+    {
+      "id": 41,
+      "marathi": "चांदी",
+      "hindi": "चाँदी",
+      "bengali": "রুপো"
+    },
+    {
+      "id": 42,
+      "marathi": "सोने",
+      "hindi": "सोना",
+      "bengali": "সোনা"
+    },
+    {
+      "id": 43,
+      "marathi": "सुगंध",
+      "hindi": "खुशबू",
+      "bengali": "সুবাস"
+    },
+    {
+      "id": 44,
+      "marathi": "सूर्यास्त",
+      "hindi": "सूर्यास्त",
+      "bengali": "সুর্যাস্ত"
+    },
+    {
+      "id": 45,
+      "marathi": "जहाज",
+      "hindi": "जहाज़",
+      "bengali": "জাহাজ"
+    },
+    {
+      "id": 46,
+      "marathi": "समुद्र",
+      "hindi": "समुद्र",
+      "bengali": "সমুদ্র"
+    },
+    {
+      "id": 47,
+      "marathi": "मोती",
+      "hindi": "मोती",
+      "bengali": "মুক্তা"
+    },
+    {
+      "id": 48,
+      "marathi": "संगीत",
+      "hindi": "संगीत",
+      "bengali": "সঙ্গীত"
+    },
+    {
+      "id": 49,
+      "marathi": "मिठाई",
+      "hindi": "मिठाई",
+      "bengali": "মিঠাই"
+    },
+    {
+      "id": 50,
+      "marathi": "नाच",
+      "hindi": "नृत्य",
+      "bengali": "নাচ"
+    },
+    {
+      "id": 51,
+      "marathi": "बाग",
+      "hindi": "बगीचा",
+      "bengali": "বাগান"
+    },
+    {
+      "id": 52,
+      "marathi": "धागा",
+      "hindi": "धागा",
+      "bengali": "সুতো"
+    },
+    {
+      "id": 53,
+      "marathi": "झाड",
+      "hindi": "पेड़",
+      "bengali": "গাছ"
+    },
+    {
+      "id": 54,
+      "marathi": "बाहुली",
+      "hindi": "गुड़िया",
+      "bengali": "পুতুল"
+    },
+    {
+      "id": 55,
+      "marathi": "आनंद",
+      "hindi": "आनंद",
+      "bengali": "খুশি"
+    },
+    {
+      "id": 56,
+      "marathi": "आग",
+      "hindi": "आग",
+      "bengali": "আগুন"
+    },
+    {
+      "id": 57,
+      "marathi": "कापूस",
+      "hindi": "रुई",
+      "bengali": "তুলা"
+    },
+    {
+      "id": 58,
+      "marathi": "तराफा",
+      "bengali": "ভেলা"
+    },
+    {
+      "id": 59,
+      "marathi": "मासा",
+      "hindi": "मछली",
+      "bengali": "মাছ"
+    },
+    {
+      "id": 60,
+      "marathi": "धबधबा",
+      "hindi": "झरना",
+      "bengali": "ঝর্ণা"
+    },
+    {
+      "id": 61,
+      "marathi": "स्फुल्लिंग",
+      "hindi": "चिंगारी",
+      "bengali": "ফুলকি"
+    },
+    {
+      "id": 62,
+      "marathi": "दिवा",
+      "hindi": "दीपक",
+      "bengali": "প্রদীপ"
+    },
+    {
+      "id": 63,
+      "marathi": "भेट",
+      "hindi": "उपहार",
+      "bengali": "উপহার"
+    },
+    {
+      "id": 64,
+      "marathi": "श्रावण",
+      "hindi": "सावन",
+      "bengali": "শ্রাবণ"
+    },
+    {
+      "id": 65,
+      "marathi": "पाऊस",
+      "hindi": "बारिश",
+      "bengali": "বর্ষা"
+    },
+    {
+      "id": 66,
+      "marathi": "मोर",
+      "hindi": "मोर",
+      "bengali": "ময়ূর"
+    },
+    {
+      "id": 67,
+      "marathi": "घोडा",
+      "hindi": "घोड़ा",
+      "bengali": "ঘোড়া"
+    },
+    {
+      "id": 68,
+      "marathi": "मांजर",
+      "hindi": "बिल्ली",
+      "bengali": "বিড়াল"
+    },
+    {
+      "id": 69,
+      "marathi": "कुत्रा",
+      "hindi": "कुत्ता",
+      "bengali": "কুকুর"
+    },
+    {
+      "id": 70,
+      "marathi": "अंडे",
+      "hindi": "अंडा",
+      "bengali": "ডিম"
+    },
+    {
+      "id": 71,
+      "marathi": "गाव",
+      "hindi": "गाँव",
+      "bengali": "গ্রাম"
+    },
+    {
+      "id": 72,
+      "marathi": "शहर",
+      "hindi": "शहर",
+      "bengali": "শহর"
+    },
+    {
+      "id": 73,
+      "marathi": "देश",
+      "hindi": "देश",
+      "bengali": "দেশ"
+    },
+    {
+      "id": 74,
+      "marathi": "चष्मा",
+      "hindi": "चश्मा",
+      "bengali": "চশমা"
+    },
+    {
+      "id": 75,
+      "marathi": "चॉकलेट",
+      "hindi": "चॉकलेट",
+      "bengali": "চকলেট"
+    },
+    {
+      "id": 76,
+      "marathi": "लॉझेंज",
+      "bengali": "লজেন্স"
+    },
+    {
+      "id": 77,
+      "marathi": "रंग",
+      "hindi": "रंग",
+      "bengali": "রং"
+    },
+    {
+      "id": 78,
+      "marathi": "आंबा",
+      "hindi": "आम",
+      "bengali": "আম"
+    },
+    {
+      "id": 79,
+      "marathi": "जांभूळ",
+      "hindi": "जामुन",
+      "bengali": "জাম"
+    },
+    {
+      "id": 80,
+      "marathi": "फणस",
+      "hindi": "कटहल",
+      "bengali": "কাঁঠাল"
+    },
+    {
+      "id": 81,
+      "marathi": "नारळ",
+      "hindi": "नारियल",
+      "bengali": "নারকেল"
+    },
+    {
+      "id": 82,
+      "marathi": "वायू",
+      "hindi": "हवा",
+      "bengali": "বায়ু"
+    },
+    {
+      "id": 83,
+      "marathi": "पंख",
+      "hindi": "पंख",
+      "bengali": "ডানা"
+    },
+    {
+      "id": 84,
+      "marathi": "गाडी",
+      "hindi": "गाड़ी",
+      "bengali": "গাড়ি"
+    },
+    {
+      "id": 85,
+      "marathi": "बस",
+      "hindi": "बस",
+      "bengali": "বাস"
+    },
+    {
+      "id": 86,
+      "marathi": "ट्रेन",
+      "hindi": "ट्रेन",
+      "bengali": "ট্রেন"
+    },
+    {
+      "id": 87,
+      "marathi": "विमान",
+      "hindi": "विमान",
+      "bengali": "বিমান"
+    },
+    {
+      "id": 88,
+      "marathi": "बर्फ",
+      "hindi": "बर्फ",
+      "bengali": "বরফ"
+    },
+    {
+      "id": 89,
+      "marathi": "पूल",
+      "hindi": "पुल",
+      "bengali": "সেতু"
+    },
+    {
+      "id": 90,
+      "marathi": "भवन",
+      "hindi": "इमारत",
+      "bengali": "ভবন"
+    },
+    {
+      "id": 91,
+      "marathi": "दरवाजा",
+      "hindi": "दरवाज़ा",
+      "bengali": "দরজা"
+    },
+    {
+      "id": 92,
+      "marathi": "खिडकी",
+      "hindi": "खिड़की",
+      "bengali": "জানালা"
+    },
+    {
+      "id": 93,
+      "marathi": "उद्यान",
+      "hindi": "उद्यान",
+      "bengali": "পার্ক"
+    },
+    {
+      "id": 94,
+      "marathi": "राजवाडा",
+      "hindi": "महल",
+      "bengali": "রাজপ্রাসাদ"
+    },
+    {
+      "id": 95,
+      "marathi": "किनारा",
+      "hindi": "किनारा",
+      "bengali": "উপকূল"
+    },
+    {
+      "id": 96,
+      "marathi": "रत्न",
+      "hindi": "रत्न",
+      "bengali": "রত্ন"
+    },
+    {
+      "id": 97,
+      "marathi": "तलाव",
+      "hindi": "तालाब",
+      "bengali": "লেক"
+    },
+    {
+      "id": 98,
+      "marathi": "धुके",
+      "hindi": "कोहरा",
+      "bengali": "কুয়াশা"
+    },
+    {
+      "id": 99,
+      "marathi": "गोड",
+      "bengali": "মিষ্টি"
+    },
+    {
+      "id": 100,
+      "marathi": "इच्छा",
+      "hindi": "इच्छा",
+      "bengali": "ইচ্ছে"
+    },
+    {
+      "id": 101,
+      "marathi": "स्वप्न",
+      "hindi": "सपना",
+      "bengali": "স্বপ্ন"
+    },
+    {
+      "id": 102,
+      "marathi": "केक",
+      "hindi": "केक",
+      "bengali": "কেক"
+    },
+    {
+      "id": 103,
+      "marathi": "दूध",
+      "hindi": "दूध",
+      "bengali": "দুধ"
+    },
+    {
+      "id": 104,
+      "marathi": "नावाडी",
+      "hindi": "नाविक",
+      "bengali": "কান্ডারী"
+    },
+    {
+      "id": 105,
+      "marathi": "वीज",
+      "hindi": "बिजली",
+      "bengali": "বিজলি"
+    },
+    {
+      "id": 106,
+      "marathi": "टपालपेटी",
+      "hindi": "डाकपेटी",
+      "bengali": "ডাকবাক্স"
+    },
+    {
+      "id": 107,
+      "marathi": "डबा",
+      "hindi": "डिब्बा",
+      "bengali": "টিফিন"
+    },
+    {
+      "id": 108,
+      "marathi": "कविता",
+      "hindi": "कविता",
+      "bengali": "ছড়া"
+    },
+    {
+      "id": 109,
+      "marathi": "लाकूड",
+      "hindi": "लकड़ी",
+      "bengali": "কাঠ"
+    },
+    {
+      "id": 110,
+      "marathi": "कपडा",
+      "hindi": "कपड़ा",
+      "bengali": "কাপড়"
+    },
+    {
+      "id": 111,
+      "marathi": "मैत्री",
+      "hindi": "दोस्ती",
+      "bengali": "বন্ধুত্ব"
+    },
+    {
+      "id": 112,
+      "marathi": "मैना",
+      "hindi": "मैना",
+      "bengali": "ময়না"
+    },
+    {
+      "id": 113,
+      "marathi": "घुबड",
+      "hindi": "उल्लू",
+      "bengali": "পেঁচা"
+    },
+    {
+      "id": 114,
+      "marathi": "डॉल्फिन",
+      "hindi": "डॉल्फिन",
+      "bengali": "ডলফিন"
+    },
+    {
+      "id": 115,
+      "marathi": "पेंग्विन",
+      "hindi": "पेंगुइन",
+      "bengali": "পেঙ্গুইন"
+    },
+    {
+      "id": 116,
+      "marathi": "व्हेल",
+      "hindi": "व्हेल",
+      "bengali": "তিমি"
+    },
+    {
+      "id": 117,
+      "marathi": "क्षितिज",
+      "hindi": "क्षितिज",
+      "bengali": "দিগন্ত"
+    },
+    {
+      "id": 118,
+      "marathi": "नक्षत्र",
+      "hindi": "नक्षत्र",
+      "bengali": "নক্ষত্র"
+    },
+    {
+      "id": 119,
+      "marathi": "पुत्र",
+      "hindi": "बेटा",
+      "bengali": "পুত্র"
+    },
+    {
+      "id": 120,
+      "marathi": "कन्या",
+      "hindi": "बेटी",
+      "bengali": "কন্যা"
+    },
+    {
+      "id": 121,
+      "marathi": "स्वर्ग",
+      "hindi": "स्वर्ग",
+      "bengali": "স্বর্গ"
+    },
+    {
+      "id": 122,
+      "marathi": "कमळ",
+      "hindi": "कमल",
+      "bengali": "কমল"
+    },
+    {
+      "id": 123,
+      "marathi": "तेज",
+      "hindi": "चमक",
+      "bengali": "উজ্জ্বলতা"
+    },
+    {
+      "id": 124,
+      "marathi": "मन",
+      "hindi": "मन",
+      "bengali": "মন"
+    },
+    {
+      "id": 125,
+      "marathi": "कथाकार",
+      "bengali": "গল্পকার"
+    },
+    {
+      "id": 126,
+      "marathi": "सागर",
+      "hindi": "सागर",
+      "bengali": "সাগর"
+    },
+    {
+      "id": 127,
+      "marathi": "कोशागार",
+      "hindi": "खजाना",
+      "bengali": "কোষাগার"
+    },
+    {
+      "id": 128,
+      "marathi": "धन",
+      "hindi": "धन",
+      "bengali": "ধন"
+    },
+    {
+      "id": 129,
+      "marathi": "मणी",
+      "hindi": "मणि",
+      "bengali": "মনি"
+    },
+    {
+      "id": 130,
+      "marathi": "कल्पवृक्ष",
+      "bengali": "কল্পবৃক্ষ"
+    },
+    {
+      "id": 131,
+      "marathi": "कांचन",
+      "bengali": "কাঞ্চন"
+    },
+    {
+      "id": 132,
+      "marathi": "जैतून",
+      "bengali": "জলপাই"
+    },
+    {
+      "id": 133,
+      "marathi": "शुक्रतारा",
+      "bengali": "শুকতারা"
+    },
+    {
+      "id": 134,
+      "marathi": "निलिमा",
+      "bengali": "নীলিমা"
+    },
+    {
+      "id": 135,
+      "marathi": "विहीर",
+      "hindi": "कुआँ",
+      "bengali": "কুয়ো"
+    },
+    {
+      "id": 136,
+      "marathi": "कविता",
+      "hindi": "कविता",
+      "bengali": "কবিতা"
+    },
+    {
+      "id": 137,
+      "marathi": "वही",
+      "bengali": "খাতা"
+    },
+    {
+      "id": 138,
+      "marathi": "पेन",
+      "hindi": "कलम",
+      "bengali": "কলম"
+    },
+    {
+      "id": 139,
+      "marathi": "पेन्सिल",
+      "hindi": "पेंसिल",
+      "bengali": "পেন্সিল"
+    },
+    {
+      "id": 140,
+      "marathi": "रुबी",
+      "bengali": "রুবি"
+    },
+    {
+      "id": 141,
+      "marathi": "किल्ली",
+      "hindi": "चाबी",
+      "bengali": "চাবি"
+    },
+    {
+      "id": 142,
+      "marathi": "गुप्तधन",
+      "bengali": "গুপ্তধন"
+    },
+    {
+      "id": 143,
+      "marathi": "भिरकी",
+      "bengali": "লাটিম"
+    },
+    {
+      "id": 144,
+      "marathi": "कंचे",
+      "bengali": "মার্বেল"
+    },
+    {
+      "id": 145,
+      "marathi": "खेळघर",
+      "bengali": "খেলাঘর"
+    },
+    {
+      "id": 146,
+      "marathi": "हेलिकॉप्टर",
+      "hindi": "हेलीकॉप्टर",
+      "bengali": "হেলিকপ্টার"
+    },
+    {
+      "id": 147,
+      "marathi": "फानूस",
+      "hindi": "लालटेन",
+      "bengali": "ফানুস"
+    },
+    {
+      "id": 148,
+      "marathi": "काव्य",
+      "hindi": "काव्य",
+      "bengali": "কাব্য"
+    },
+    {
+      "id": 149,
+      "marathi": "मूळ",
+      "hindi": "जड़",
+      "bengali": "শিকড়"
+    },
+    {
+      "id": 150,
+      "marathi": "फांदी",
+      "hindi": "शाखा",
+      "bengali": "ডাল"
+    },
+    {
+      "id": 151,
+      "marathi": "पान",
+      "hindi": "पत्ता",
+      "bengali": "পাতা"
+    },
+    {
+      "id": 152,
+      "marathi": "फुलदाणी",
+      "hindi": "फूलदान",
+      "bengali": "ফুলদানী"
+    },
+    {
+      "id": 153,
+      "marathi": "सुगंध",
+      "hindi": "खुशबू",
+      "bengali": "ঘ্রাণ"
+    },
+    {
+      "id": 154,
+      "marathi": "सावली",
+      "hindi": "परछाई",
+      "bengali": "ছায়া"
+    },
+    {
+      "id": 155,
+      "marathi": "हलचल",
+      "hindi": "हलचल",
+      "bengali": "আলোড়ন"
+    },
+    {
+      "id": 156,
+      "marathi": "जलपरी",
+      "hindi": "जलपरी",
+      "bengali": "জলপরী"
+    },
+    {
+      "id": 157,
+      "marathi": "गुलाब",
+      "hindi": "गुलाब",
+      "bengali": "গোলাপ"
+    },
+    {
+      "id": 158,
+      "marathi": "उत्साह",
+      "hindi": "उत्साह",
+      "bengali": "উল্লাস"
+    },
+    {
+      "id": 159,
+      "marathi": "आकांक्षा",
+      "hindi": "आकांक्षा",
+      "bengali": "আকাঙ্ক্ষা"
+    },
+    {
+      "id": 160,
+      "marathi": "लोककथा",
+      "hindi": "लोककथा",
+      "bengali": "লোককথা"
+    },
+    {
+      "id": 161,
+      "marathi": "समुद्रकिनारा",
+      "bengali": "সৈকত"
+    },
+    {
+      "id": 162,
+      "marathi": "मुक्तमंच",
+      "bengali": "মুক্তমঞ্চ"
+    },
+    {
+      "id": 163,
+      "marathi": "मंच",
+      "hindi": "मंच",
+      "bengali": "মঞ্চ"
+    },
+    {
+      "id": 164,
+      "marathi": "कार्यक्रम",
+      "hindi": "कार्यक्रम",
+      "bengali": "অনুষ্ঠান"
+    },
+    {
+      "id": 165,
+      "marathi": "रूप",
+      "hindi": "रूप",
+      "bengali": "রূপ"
+    },
+    {
+      "id": 166,
+      "marathi": "पात्र",
+      "hindi": "पात्र",
+      "bengali": "চরিত্র"
+    },
+    {
+      "id": 167,
+      "marathi": "पांघरूण",
+      "bengali": "লেপ"
+    },
+    {
+      "id": 168,
+      "marathi": "कागद",
+      "hindi": "कागज़",
+      "bengali": "কাগজ"
+    },
+    {
+      "id": 169,
+      "marathi": "खीर",
+      "hindi": "खीर",
+      "bengali": "খির"
+    },
+    {
+      "id": 170,
+      "marathi": "पायस",
+      "bengali": "পায়েস"
+    },
+    {
+      "id": 171,
+      "marathi": "सौंदर्य",
+      "hindi": "सौंदर्य",
+      "bengali": "সৌন্দর্য"
+    },
+    {
+      "id": 172,
+      "marathi": "नंदनवन",
+      "bengali": "নন্দনকানন"
+    },
+    {
+      "id": 173,
+      "marathi": "बेट",
+      "hindi": "द्वीप"
+    },
+    {
+      "id": 174,
+      "marathi": "अरण्य"
+    },
+    {
+      "id": 175,
+      "marathi": "मार्ग",
+      "hindi": "रास्ता"
+    },
+    {
+      "id": 176,
+      "marathi": "सकाळ",
+      "hindi": "सुबह"
+    },
+    {
+      "id": 177,
+      "marathi": "संध्याकाळ",
+      "hindi": "शाम"
+    },
+    {
+      "id": 178,
+      "marathi": "रात्र",
+      "hindi": "रात"
+    },
+    {
+      "id": 179,
+      "marathi": "बासरी",
+      "hindi": "बांसुरी"
+    },
+    {
+      "id": 180,
+      "marathi": "शंख",
+      "hindi": "शंख"
+    },
+    {
+      "id": 181,
+      "marathi": "ढोल",
+      "hindi": "ढोल"
+    },
+    {
+      "id": 182,
+      "marathi": "सितार",
+      "hindi": "सितार"
+    },
+    {
+      "id": 183,
+      "marathi": "बाळ",
+      "hindi": "बच्चा"
+    },
+    {
+      "id": 184,
+      "marathi": "चिमुरडी"
+    },
+    {
+      "id": 185,
+      "marathi": "मुकुट",
+      "hindi": "मुकुट"
+    },
+    {
+      "id": 186,
+      "marathi": "पत्र",
+      "hindi": "पत्र"
+    },
+    {
+      "id": 187,
+      "marathi": "टपालवाहक",
+      "hindi": "डाकिया"
+    },
+    {
+      "id": 188,
+      "marathi": "पाऊल",
+      "hindi": "कदम"
+    },
+    {
+      "id": 189,
+      "marathi": "क्षण",
+      "hindi": "पल"
+    },
+    {
+      "id": 190,
+      "marathi": "मोहिम",
+      "hindi": "अभियान"
+    },
+    {
+      "id": 191,
+      "marathi": "सण",
+      "hindi": "त्योहार"
+    },
+    {
+      "id": 192,
+      "marathi": "पवित्रता",
+      "hindi": "पवित्रता"
+    },
+    {
+      "id": 193,
+      "marathi": "गोडधोड"
+    },
+    {
+      "id": 194,
+      "marathi": "लपाछपी",
+      "hindi": "लुका-छिपी"
+    },
+    {
+      "id": 195,
+      "marathi": "उंदीर",
+      "hindi": "चूहा"
+    },
+    {
+      "id": 196,
+      "marathi": "बेडूक",
+      "hindi": "मेंढक"
+    },
+    {
+      "id": 197,
+      "marathi": "जलाशय",
+      "hindi": "जलाशय"
+    },
+    {
+      "id": 198,
+      "marathi": "झोप",
+      "hindi": "नींद"
+    }
+  ]
+}

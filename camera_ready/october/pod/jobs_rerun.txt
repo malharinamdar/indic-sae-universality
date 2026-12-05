@@ -1,0 +1,4 @@
+hindi_54M
+marathi_54M
+bengali_54M
+hindi_tr

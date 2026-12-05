@@ -6,7 +6,7 @@ from sae import SAE, MatryoshkaSAE, BatchTopKMatryoshkaSAE
 
 
 def load_sae(path, device="cpu"):
-    blob = torch.load(path, weights_only=False)
+    blob = torch.load(path, map_location="cpu", weights_only=False)
     if blob["type"] == "batchtopk_matryoshka":
         sae = BatchTopKMatryoshkaSAE(blob["d_model"], blob["d_hidden"],
                                      blob["prefixes"], k=blob.get("k", 32),

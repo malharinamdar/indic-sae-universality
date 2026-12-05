@@ -1,0 +1,26 @@
+# Wave 1 (~25 jobs). Order = priority; run_queue deals them round-robin to the GPUs.
+hindi_54M
+marathi_54M
+bengali_54M
+hindi_tr
+bengali_tr
+random_hindi_tr_a
+random_bengali_tr_a
+random_marathi_c
+random_bengali_c
+random_hindi_c
+random_marathi_nga
+random_bengali_nga
+random_hindi_nga
+random_hindi_tr_b
+random_bengali_tr_b
+random_marathi_d
+random_bengali_d
+random_hindi_d
+random_hindi_tr_c
+random_bengali_tr_c
+random_marathi_e
+random_bengali_e
+random_hindi_e
+random_hindi_tr_nga
+random_bengali_tr_nga

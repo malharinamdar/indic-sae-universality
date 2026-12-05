@@ -1,0 +1,54 @@
+{
+  "n": 94,
+  "inputs": [
+    "fused_hindi_54M__hindi-generated-s101.npz",
+    "fused_hindi_54M__hindi-translated-s111.npz",
+    "fused_bengali_54M__beng-generated-s303.npz",
+    "fused_bengali_54M__beng-translated-s313.npz",
+    "fused_random_hindi__hindi-generated-s101.npz",
+    "fused_random_hindi__hindi-translated-s111.npz",
+    "fused_random_bengali__beng-generated-s303.npz",
+    "fused_random_bengali__beng-translated-s313.npz"
+  ],
+  "layer": 3,
+  "space": "raw",
+  "measure": "centered",
+  "draws": 5000,
+  "baseline_draws": 1,
+  "cells": [
+    "direct/direct",
+    "direct/translated",
+    "translated/direct",
+    "translated/translated"
+  ],
+  "gaps": [
+    0.554446172823874,
+    0.576758848084928,
+    0.5796916606012081,
+    0.5442608917774469
+  ],
+  "direct_minus_each": [
+    0.0,
+    -0.02231267526105407,
+    -0.025245487777334152,
+    0.01018528104642713
+  ],
+  "difference_ci95": [
+    [
+      0.0,
+      0.0
+    ],
+    [
+      -0.09352364082023493,
+      0.052765279375200834
+    ],
+    [
+      -0.10417104515992208,
+      0.049597060113568396
+    ],
+    [
+      -0.06477114846468036,
+      0.082027684897507
+    ]
+  ]
+}
