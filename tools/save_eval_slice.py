@@ -2,7 +2,7 @@
 evaluations survive deletion of the full memmap. Only valid as a random
 sample when the source extraction was shuffled.
 
-  python save_eval_slice.py --src $ARTIFACT_DIR/real/hindi_54M_layer3 \
+  python -m tools.save_eval_slice --src $ARTIFACT_DIR/real/hindi_54M_layer3 \
       --out $ARTIFACT_DIR/eval/hindi_54M_layer3_eval2M
 """
 import argparse

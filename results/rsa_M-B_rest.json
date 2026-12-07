@@ -1,10 +1,10 @@
 {
   "label": "M-B_rest",
   "n_concepts": 70,
-  "rho": 0.1965260862350059,
-  "null_mean": 0.0003774464235101174,
-  "null_sd": 0.05940939003366588,
-  "p": 0.0009998000399920016,
+  "rho": 0.21962042197367496,
+  "null_mean": -0.0002309418827779563,
+  "null_sd": 0.062469119971260076,
+  "p": 0.0003999200159968006,
   "exclude_with": [
     "concept_sig_hindi.npz",
     "concept_sig_random_hindi.npz"

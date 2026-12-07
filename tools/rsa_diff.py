@@ -3,7 +3,7 @@ random-init floor's RSA? Paired bootstrap over the shared concept set (same
 resample for trained and floor each iteration), 95% percentile CI of the
 difference, optional Bonferroni-corrected CI.
 
-  python rsa_diff.py --ta concept_sig_hindi.npz --tb concept_sig_bengali.npz \
+  python -m tools.rsa_diff --ta concept_sig_hindi.npz --tb concept_sig_bengali.npz \
          --fa concept_sig_random_hindi.npz --fb concept_sig_random_bengali.npz \
          --label H-B --boots 10000 --bonferroni 3
 
@@ -17,16 +17,8 @@ import os
 import numpy as np
 from scipy.stats import spearmanr
 
-import config as C
-
-
-def _resolve(p):
-    return p if os.path.dirname(p) else os.path.join(C.SAE_CKPT_DIR, p)
-
-
-def load(p):
-    z = np.load(_resolve(p), allow_pickle=True)
-    return list(z["concept_ids"]), z["signatures"]
+from src import config as C
+from src.signatures import load_signatures
 
 
 def sim(sig):
@@ -55,8 +47,11 @@ def main():
     ap.add_argument("--common-with", nargs="*", default=[],
                     help="extra signature .npz files whose concept sets further "
                          "restrict the intersection (composition control)")
+    ap.add_argument("--positional", action="store_true",
+                    help="skip the Bengali alignment (Appendix A.1 comparison only)")
     args = ap.parse_args()
 
+    load = lambda p: load_signatures(p, positional=args.positional)
     (ita, sta), (itb, stb) = load(args.ta), load(args.tb)
     (ifa, sfa), (ifb, sfb) = load(args.fa), load(args.fb)
     inter = set(ita) & set(itb) & set(ifa) & set(ifb)

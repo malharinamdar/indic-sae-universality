@@ -2,14 +2,14 @@
 al., 2025) into CKPT_DIR under the names config.py expects, and check each
 file's SHA-256 against the hash recorded in results/meta_<model>.json.
 
-  CKPT_DIR=checkpoints python download_checkpoints.py
+  CKPT_DIR=checkpoints python -m tools.download_checkpoints
 """
 import hashlib
 import os
 
 from huggingface_hub import hf_hub_download
 
-import config as C
+from src import config as C
 
 # config name -> (Hugging Face model repo, file, SHA-256)
 CHECKPOINTS = {

@@ -1,8 +1,8 @@
-"""Zero-signal diagnostic simulations for Appendix E: (1) occurrence-frequency
+"""Zero-signal diagnostic simulations for Appendix C: (1) occurrence-frequency
 leakage into cross-model RSA (E.1); (2) sparse-profile inflation of matching
 statistics (E.2). Pure numpy/scipy; CPU, ~10 s.
 
-  python diagnostic_sims.py
+  python -m tools.diagnostic_sims
 """
 import numpy as np
 from scipy.stats import spearmanr
@@ -81,4 +81,4 @@ if __name__ == "__main__":
     sim1_occurrence_leakage()
     sim2_sparse_matching()
     print("=" * 68)
-    print("These values correspond to Appendix E.1/E.2.")
+    print("These values correspond to Appendix C.1/C.2.")

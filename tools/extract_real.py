@@ -1,7 +1,7 @@
 """Extract layer-L residual-stream activations over the real corpus into an
 on-disk fp16 memmap, dropping each window's first position.
 
-  python extract_real.py --model hindi_54M --layer 3 --target-tokens 25000000 \
+  python -m tools.extract_real --model hindi_54M --layer 3 --target-tokens 25000000 \
          --shuffle-stories --shuffle-seed 101 --hf-cache $HF_CACHE
 
 Outputs -> ARTIFACT_DIR/real/<model>_layer<L>/ (acts.f16, toks.i32, meta.json)
@@ -18,8 +18,8 @@ import torch
 from transformers import AutoTokenizer
 from huggingface_hub import HfApi, hf_hub_download
 
-import config as C
-from slm import load_slm
+from src import config as C
+from src.slm import load_slm
 
 
 def sha256_of(path, buf=1 << 20):

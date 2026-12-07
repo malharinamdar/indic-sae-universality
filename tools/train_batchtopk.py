@@ -1,7 +1,7 @@
 """Train a BatchTopK Matryoshka SAE on extracted activations and print the
 health verdict (FVE >= 85%, L0 ~= k, dead < 10%, over >= 1M tokens).
 
-  python train_batchtopk.py --acts artifacts/real/hindi_54M_layer3
+  python -m tools.train_batchtopk --acts artifacts/real/hindi_54M_layer3
 """
 import argparse
 import json
@@ -11,8 +11,8 @@ import numpy as np
 import torch
 import torch.nn.functional as F
 
-import config as C
-from sae import BatchTopKMatryoshkaSAE
+from src import config as C
+from src.sae import BatchTopKMatryoshkaSAE
 
 
 def open_acts(acts_dir):

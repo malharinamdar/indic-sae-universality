@@ -4,7 +4,7 @@ Within-language FIRST vs REST via concept-frequency stability, a classifier
 two-sample test (C2ST), and a topic-histogram shift; optional cross-lingual
 positional-excess check. Needs only the raw datasets + a sentence embedder.
 
-  python corpus_audit.py --langs hindi marathi bengali --hf-cache $HF_CACHE
+  python -m tools.corpus_audit --langs hindi marathi bengali --hf-cache $HF_CACHE
 """
 import argparse
 import itertools
@@ -20,8 +20,8 @@ from sklearn.pipeline import make_pipeline
 from sklearn.preprocessing import StandardScaler
 from transformers import AutoTokenizer
 
-import config as C
-from extract_real import iter_texts, HF_DATASET, lang_of
+from src import config as C
+from tools.extract_real import iter_texts, HF_DATASET, lang_of
 
 
 class Reservoir:

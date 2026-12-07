@@ -1,107 +1,132 @@
 # Real or Illusory? Stress-Testing Sparse-Feature Universality and the Matryoshka Hierarchy in Monolingual Indic Small Language Models
 
-*UniReps 2026: 4th Workshop on Unifying Representations in Neural Models - NeurIPS Satellite event, Paris*
+[Malhar Inamdar](https://github.com/malharinamdar), Pune Institute of Computer Technology (PICT)
 
-Code, seeds and stored outputs for the paper.
+[![Workshop](https://img.shields.io/badge/UniReps-2026-4b44ce)](https://unireps.org)
+[![Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Models-yellow)](https://huggingface.co/malharinamdar/indic-sae-universality)
+[![Python](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-## Overview
+**Accepted at** the 4th Workshop on Unifying Representations in Neural Models (UniReps 2026), NeurIPS satellite event, Paris. Extended Abstract Track.
 
-We test two sparse autoencoder (SAE) claims, cross-model feature universality and the coarse-to-fine hierarchy of Matryoshka SAEs, on three 54M-parameter models. Each was trained from scratch on synthetic Hindi, Marathi or Bengali children's stories ([Regional-TinyStories](https://aclanthology.org/2025.findings-ijcnlp.142/)). The models are compared with Representational Similarity Analysis (RSA) over a shared set of nouns. Each trained pair is compared against two reference points:
+## Abstract
 
-- a **floor**: the same pipeline run on untrained, randomly initialized models;
-- a **ceiling**: two SAE seeds trained on the same model.
-
-What we find:
-
-- Untrained models already reach ρ = 0.33–0.46, and every pair passes the standard label-permutation test (p = 2×10⁻⁴).
-- Measured against the floor with Bonferroni correction (m = 3), no pair is significant on its full concept set.
-- Restricting Marathi–Bengali to the 129 concepts used for the Hindi pairs gives Δρ = 0.23–0.25, which is significant against both floor draws at m = 3.
-- The Matryoshka hierarchy shows up in reconstruction and firing rates but not in decoder geometry.
-
-## Main result (Table 1)
-
-| Comparison | \|C\| | ρ trained | ρ floor | Δρ | 95% CI | 98.33% CI | Output in `results/` |
-|---|--:|--:|--:|--:|:-:|:-:|---|
-| Hindi–Marathi | 129 | 0.549 | 0.459 | 0.090 | [−0.046, 0.226] | [−0.077, 0.265] | `rsa_diff_H-M.json` |
-| Hindi–Bengali | 129 | 0.500 | 0.328 | 0.173 | [0.006, 0.334] | [−0.029, 0.372] | `rsa_diff_H-B.json` |
-| Marathi–Bengali | 199 | 0.431 | 0.384 | 0.047 | [−0.073, 0.170] | [−0.101, 0.198] | `rsa_diff_M-B.json` |
-| Hindi–Bengali, floor B | 129 | 0.500 | 0.344 | 0.157 | [−0.007, 0.317] | [−0.045, 0.353] | `rsa_diff_H-B_floorB.json` |
-| Marathi–Bengali (129), floor A | 129 | 0.499 | 0.246 | **0.253** | **[0.082, 0.412]** | **[0.047, 0.455]** | `rsa_diff_M-B_common.json` |
-| Marathi–Bengali (129), floor B | 129 | 0.499 | 0.271 | **0.228** | **[0.058, 0.388]** | **[0.025, 0.426]** | `rsa_diff_M-B_common_floorB.json` |
-
-Ceiling: two SAE seeds on the Hindi model give ρ = 0.939 (`rsa_ceiling_H.json`), and 0.934 when the occurrence samples also differ (`rsa_ceiling_H_honest.json`).
-
-## Repository layout
-
-| File | Purpose | Paper |
-|---|---|---|
-| `config.py`, `slm.py` | paths; nanoGPT-style model and checkpoint loading | §2 |
-| `download_checkpoints.py` | fetch the three trained checkpoints and verify their SHA-256 | §2 |
-| `make_random_model.py` | seeded untrained models for the floors | §2 |
-| `extract_real.py` | layer-3 residual-stream extraction from a random story sample | §2, B.2 |
-| `sae.py`, `train_batchtopk.py` | BatchTopK Matryoshka SAE (4,096 features, k = 32) | §2, B.4 |
-| `concept_probe.py` | equal-count concept signatures; `--raw` skips the SAE | §2, D.1 |
-| `rsa_match.py` | RSA with a 5,000-shuffle label-permutation test | §2, §3 |
-| `rsa_diff.py` | paired bootstrap of Δρ = ρ_trained − ρ_floor with Bonferroni CIs | Table 1 |
-| `hierarchy_eval.py` | Matryoshka diagnostics; `--plot` draws Figure 2 | §3, C |
-| `diagnostic_sims.py` | zero-signal simulations | E.1, E.2 |
-| `matching.py` | token-profile feature matching (the earlier method) | E.2 |
-| `corpus_audit.py`, `compare_runs.py` | sampling check; first-slice vs. random-sample runs | B.2, B.3 |
-| `nnsight_check.py` | NNsight cross-check of the extraction | J |
-| `save_eval_slice.py`, `featutil.py` | activation slices for later evaluation; SAE loading | |
-| `reproduce_stats.sh` | regenerate all statistics and check them against `results/` | |
-| `lexicons/` | Marathi and Bengali word lists, hand-made Hindi mapping table | §2, B.4 |
-| `results/` | concept signatures, RSA / bootstrap / hierarchy JSON, run metadata, SAE logs, Figure 2 | |
-| [`RUNBOOK.md`](RUNBOOK.md) | the full GPU pipeline, step by step | |
+Untrained language models can pass the standard test for cross-model representational convergence. We show this on three 54M-parameter models trained from scratch on synthetic Hindi, Marathi, and Bengali children's stories, where we test two sparse autoencoder (SAE) claims: cross-model feature universality and the coarse-to-fine hierarchy of Matryoshka SAEs. Models are compared with Representational Similarity Analysis (RSA) over a shared set of nouns. For every pair we also build a *floor*, by running untrained, randomly initialized models through the same pipeline, and a *ceiling*, from two SAE seeds on one model (ρ = 0.93). The floors are already ρ = 0.39–0.48, and each of them passes the usual label-permutation test. Measured against the floor, with a second floor seed and Bonferroni correction, only Hindi–Bengali (no shared script) is significant on its full concept set, with Δρ = 0.21–0.22 against both floor seeds. A planned control that restricts Marathi–Bengali to the 128 concepts used for Hindi–Bengali gives Δρ = 0.17–0.19, significant only before correction. The Matryoshka hierarchy is visible in reconstruction and firing rates but not in decoder geometry. Code, seeds, and outputs are released.
 
 ## Installation
 
 ```bash
 git clone https://github.com/malharinamdar/indic-sae-universality.git
 cd indic-sae-universality
-pip install -r requirements.txt
+conda create -n indic-sae python=3.11 -y
+conda activate indic-sae
+python -m pip install -r requirements.txt
 ```
 
-Run every command from the repository root.
+All commands are run from the repository root. The statistics need only a CPU with `numpy` and `scipy`. The full pipeline takes about 8 hours on one NVIDIA A40 GPU.
 
-## Reproducing the statistics (CPU)
+## Models and data
 
-The stored concept signatures are enough to regenerate Table 1, the floors, the ceiling, the permutation tests, Appendix D and the sampling comparison in Appendix B.3. This needs only `numpy` and `scipy` and takes about 40 minutes:
+| Resource | Source |
+| --- | --- |
+| 54M Hindi, Marathi and Bengali models, and their training stories | [Regional-TinyStories](https://huggingface.co/TinyStories-Regional) ([Patil et al., 2025](https://aclanthology.org/2025.findings-ijcnlp.142/)) |
+| Model checkpoints and SAE weights in `safetensors` format | [Hugging Face](https://huggingface.co/malharinamdar/indic-sae-universality) |
+| Word lists and the Hindi translation table | `lexicons/` |
+| Concept signatures and all reported statistics | `results/` |
+
+Most SAEs on Hugging Face come from a later run with the same setup, so they are not the exact SAEs behind the stored signatures.
+
+## Reproducing the results
+
+The stored concept signatures are enough to regenerate every RSA, permutation and bootstrap result in the paper:
 
 ```bash
-bash reproduce_stats.sh
+bash scripts/reproduce_stats.sh
 ```
 
-Outputs are written to `reproduced/`, compared file by file with `results/`, and Table 1 is printed at the end. Expect agreement to within 1e-5; the paper's provenance audit found differences below 5×10⁻⁶.
+The outputs are written to `reproduced/` and compared with `results/`. This takes about 30 minutes on a laptop CPU.
 
-The zero-signal simulations in Appendix E take about 10 seconds:
+### Do trained models agree more than untrained ones?
+
+**Trained pairs against their floors** (Table 1). Intervals come from 10,000 paired bootstrap resamples, at 95% and Bonferroni-corrected for the three pairs (98.33%). Bold marks significance after correction.
+
+| Comparison | Concepts | ρ trained | ρ floor | Δρ | 95% CI | 98.33% CI |
+| --- | :-: | :-: | :-: | :-: | :-: | :-: |
+| Hindi–Marathi | 129 | 0.549 | 0.459 | 0.090 | [−0.046, 0.226] | [−0.077, 0.265] |
+| Hindi–Bengali, floor A | 128 | 0.592 | 0.386 | **0.206** | [0.054, 0.355] | **[0.024, 0.386]** |
+| Hindi–Bengali, floor B | 128 | 0.592 | 0.372 | **0.220** | [0.071, 0.363] | **[0.041, 0.395]** |
+| Marathi–Bengali | 198 | 0.449 | 0.478 | −0.029 | [−0.150, 0.093] | [−0.181, 0.123] |
+| Marathi–Bengali, same 128 concepts, floor A | 128 | 0.525 | 0.338 | 0.187 | [0.024, 0.345] | [−0.011, 0.377] |
+| Marathi–Bengali, same 128 concepts, floor B | 128 | 0.525 | 0.353 | 0.171 | [0.011, 0.328] | [−0.022, 0.365] |
+
+**All comparisons on one axis** (Figure 1):
 
 ```bash
-python diagnostic_sims.py
+python -m plots.plot_comparisons --results results --out assets/comparisons.png
 ```
 
-## Running the full pipeline (GPU)
+<p align="center">
+  <img src="assets/comparisons.png" width="75%" alt="RSA of trained pairs, untrained floors and the ceiling">
+</p>
+<p align="center"><em>RSA between trained models (circles), between untrained models (triangles, floors A and B), and the ceiling from two SAE seeds on the Hindi model (dashed).</em></p>
 
-The trained models and corpora are the public [Regional-TinyStories](https://huggingface.co/TinyStories-Regional) releases (Patil et al., 2025). Download the three 54M checkpoints with:
+### Does the Matryoshka hierarchy hold?
+
+**Matryoshka diagnostics** (Figure 2):
 
 ```bash
-export CKPT_DIR=checkpoints
-python download_checkpoints.py
+python -m tools.hierarchy_eval \
+    --plot results/hier_hindi.json results/hier_marathi.json results/hier_bengali.json \
+    --pdf assets/hierarchy.png
 ```
 
-SAE checkpoints are not stored in this repository; they retrain from the pinned seeds. [`RUNBOOK.md`](RUNBOOK.md) lists every command, in order. The full run takes about 8 GPU-hours on one A40.
+<p align="center">
+  <img src="assets/hierarchy.png" width="100%" alt="Matryoshka diagnostics for Hindi, Marathi and Bengali">
+</p>
+<p align="center"><em>(a) Variance explained by the first m features. (b) Mean firing frequency per prefix band. (c) Mean |cos| between decoder directions, within and between bands.</em></p>
+
+### Can the measurement itself create similarity?
+
+**Simulations with no learned signal** (Appendix C):
+
+```bash
+python -m tools.diagnostic_sims
+```
+
+## Running the full pipeline
+
+The pipeline has four steps. [`RUNBOOK.md`](RUNBOOK.md) lists every command and seed.
+
+1. **Models.** Download the trained checkpoints and create the untrained models (`download_checkpoints`, `make_random_model`).
+2. **Activations and SAEs.** Extract layer-3 activations and train one BatchTopK Matryoshka SAE per model (`extract_real`, `train_batchtopk`).
+3. **Concept signatures.** Average the SAE activations of each noun over exactly 60 occurrences (`concept_probe`).
+4. **Comparison.** Compute RSA and test each trained pair against its floor (`rsa_match`, `rsa_diff`).
+
+**Bengali noun alignment.** The Bengali noun list has one extra entry at position 173. `src/signatures.py` drops it and pairs every later noun with its translation, as described in Appendix A. The version submitted for review paired nouns by list position. Those outputs are kept in `results/positional/` because the sampling comparison in Appendix A.1 uses them.
+
+## Repository structure
+
+```text
+src/        shared code: model, SAE, paths, signature loading
+tools/      pipeline steps, statistics and checks
+plots/      Figure 1
+scripts/    reproduce_stats.sh
+lexicons/   noun lists and the Hindi translation table
+results/    concept signatures, statistics, run metadata and training logs
+assets/     figures shown in this README
+```
+
+## Acknowledgments
+
+The language models and corpora come from [Regional-TinyStories](https://huggingface.co/TinyStories-Regional). We thank the authors for open-sourcing their code, data and models. The model code follows [nanoGPT](https://github.com/karpathy/nanoGPT), and the SAEs follow [BatchTopK](https://arxiv.org/abs/2412.06410) and [Matryoshka SAEs](https://arxiv.org/abs/2503.17547).
 
 ## Citation
 
 ```bibtex
 @inproceedings{inamdar2026real,
   title     = {Real or Illusory? Stress-Testing Sparse-Feature Universality and the Matryoshka Hierarchy in Monolingual Indic Small Language Models},
-  author    = {Inamdar, Malhar},
-  booktitle = {UniReps: 4th Workshop on Unifying Representations in Neural Models},
+  author    = {Malhar Inamdar},
+  booktitle = {4th Workshop on Unifying Representations in Neural Models (UniReps)},
   year      = {2026}
 }
 ```
-
-## License
-
-[MIT](LICENSE)

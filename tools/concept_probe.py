@@ -3,9 +3,9 @@ generation lexicon. Per concept: find occurrences of the concept's word in
 this model's own corpus, mean-pool SAE feature activations over a fixed,
 equalized number of token positions.
 
-  python concept_probe.py --model hindi_54M --acts artifacts/real/hindi_54M_layer3 \
+  python -m tools.concept_probe --model hindi_54M --acts artifacts/real/hindi_54M_layer3 \
          --min-occ 60 --fixed-occ 60
-  python concept_probe.py --model random_hindi --acts artifacts/real/random_hindi_layer3 \
+  python -m tools.concept_probe --model random_hindi --acts artifacts/real/random_hindi_layer3 \
          --tag random_hindi --min-occ 60 --fixed-occ 60
 
 Saves SAE_CKPT_DIR/concept_sig_<tag>.npz (concept_ids, signatures, n_occ_used).
@@ -18,12 +18,14 @@ import numpy as np
 import torch
 from transformers import AutoTokenizer
 
-import config as C
-from featutil import load_sae
-from extract_real import lang_of
+from src import config as C
+from src.featutil import load_sae
+from tools.extract_real import lang_of
 
 
 def load_concepts(lex_dir):
+    """Number concepts by list position. The Bengali list has one extra noun, so
+    Bengali ids are paired with their translations in src/signatures.py."""
     mr = json.load(open(os.path.join(lex_dir, "marathi_prompt-elements.json")))["nouns"]
     bn = json.load(open(os.path.join(lex_dir, "bangla_prompt-elements.json")))["nouns"]
     himap = json.load(open(os.path.join(lex_dir, "hindi_lex_map.json")))

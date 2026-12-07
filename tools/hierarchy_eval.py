@@ -1,9 +1,9 @@
 """Matryoshka hierarchy diagnostics per SAE: nested-prefix FVE curve,
 firing-rate bands, decoder-cosine geometry.
 
-  python hierarchy_eval.py --sae $SAE_CKPT_DIR/hindi_54M_layer3_batchtopk.pt \
+  python -m tools.hierarchy_eval --sae $SAE_CKPT_DIR/hindi_54M_layer3_batchtopk.pt \
       --acts $ARTIFACT_DIR/real/hindi_54M_layer3 --out $SAE_CKPT_DIR/hier_hindi.json
-  python hierarchy_eval.py --plot hier_hindi.json hier_marathi.json hier_bengali.json \
+  python -m tools.hierarchy_eval --plot hier_hindi.json hier_marathi.json hier_bengali.json \
       --pdf figures/hierarchy.pdf
 """
 import argparse
@@ -14,9 +14,9 @@ import numpy as np
 import torch
 import torch.nn.functional as F
 
-import config as C
-from featutil import load_sae
-from train_batchtopk import open_acts
+from src import config as C
+from src.featutil import load_sae
+from tools.train_batchtopk import open_acts
 
 
 @torch.no_grad()
@@ -103,6 +103,7 @@ def make_plot(json_paths, pdf_path):
         ax.plot(range(len(bs)), [max(b["mean_freq"], 1e-7) for b in bs],
                 marker="o", label=r["lang"])
     ax.set_yscale("log")
+    ax.yaxis.set_minor_formatter(matplotlib.ticker.NullFormatter())
     ax.set_xticks(range(len(reports[0]["band_stats"])))
     ax.set_xticklabels([b["band"] for b in reports[0]["band_stats"]],
                        rotation=30, fontsize=7)
@@ -125,7 +126,7 @@ def make_plot(json_paths, pdf_path):
 
     fig.tight_layout()
     os.makedirs(os.path.dirname(pdf_path) or ".", exist_ok=True)
-    fig.savefig(pdf_path, bbox_inches="tight")
+    fig.savefig(pdf_path, bbox_inches="tight", dpi=300)
     print(f"[hierarchy_eval] figure -> {pdf_path}")
 
 

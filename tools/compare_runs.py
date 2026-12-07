@@ -2,7 +2,7 @@
 sample) run, everything else fixed. Pre-registered escalation criterion:
 a floor moving > 0.03.
 
-  python compare_runs.py --old <first-slice results dir> --new <shuffled results dir>
+  python -m tools.compare_runs --old <first-slice results dir> --new <shuffled results dir>
 
 Reads rsa_{H-M,H-B,M-B}.json, rsa_floor_*.json, rsa_diff_*.json from each dir;
 writes ordering_robustness.json into --new.

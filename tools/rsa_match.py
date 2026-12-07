@@ -2,7 +2,7 @@
 concept x concept cosine-similarity matrices on the concept intersection,
 with a concept-label permutation null.
 
-  python rsa_match.py --a concept_sig_marathi.npz --b concept_sig_bengali.npz --label M-B
+  python -m tools.rsa_match --a concept_sig_marathi.npz --b concept_sig_bengali.npz --label M-B
 """
 import argparse
 import os
@@ -10,11 +10,8 @@ import os
 import numpy as np
 from scipy.stats import spearmanr
 
-import config as C
-
-
-def _resolve(path):
-    return path if os.path.dirname(path) else os.path.join(C.SAE_CKPT_DIR, path)
+from src import config as C
+from src.signatures import load_signatures
 
 
 def sim_matrix(sig):
@@ -35,21 +32,21 @@ def main():
     ap.add_argument("--exclude-with", nargs="*", default=[],
                     help="drop the concepts shared by all of these signature files "
                          "(e.g. the Hindi pair's set, leaving the other 70 concepts)")
+    ap.add_argument("--positional", action="store_true",
+                    help="skip the Bengali alignment (Appendix A.1 comparison only)")
     args = ap.parse_args()
 
-    A = np.load(_resolve(args.a), allow_pickle=True)
-    B = np.load(_resolve(args.b), allow_pickle=True)
-    ida, idb = list(A["concept_ids"]), list(B["concept_ids"])
+    load = lambda p: load_signatures(p, positional=args.positional)
+    (ida, sa), (idb, sb) = load(args.a), load(args.b)
     common = sorted(set(ida) & set(idb))
     if args.exclude_with:
-        drop = set.intersection(*[set(np.load(_resolve(f), allow_pickle=True)["concept_ids"])
-                                  for f in args.exclude_with])
+        drop = set.intersection(*[set(load(f)[0]) for f in args.exclude_with])
         common = [c for c in common if c not in drop]
     if len(common) < 10:
         print(f"[rsa] only {len(common)} shared concepts — too few to test.")
         return
-    sa = A["signatures"][[ida.index(c) for c in common]]
-    sb = B["signatures"][[idb.index(c) for c in common]]
+    sa = sa[[ida.index(c) for c in common]]
+    sb = sb[[idb.index(c) for c in common]]
 
     Ma, Mb = sim_matrix(sa), sim_matrix(sb)
     ua = upper(Ma)

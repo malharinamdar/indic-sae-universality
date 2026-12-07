@@ -2,7 +2,7 @@
 per-token-id activation profiles over the shared vocabulary (greedy best
 match + Hungarian assignment, permutation null, BH-FDR).
 
-  python matching.py --hindi-acts artifacts/real/hindi_54M_layer3 \
+  python -m tools.matching --hindi-acts artifacts/real/hindi_54M_layer3 \
       --marathi-acts artifacts/real/marathi_54M_layer3
 """
 import argparse
@@ -14,8 +14,8 @@ import torch
 from scipy.optimize import linear_sum_assignment
 from transformers import AutoTokenizer
 
-import config as C
-from featutil import load_sae
+from src import config as C
+from src.featutil import load_sae
 
 
 def open_acts(acts_dir):

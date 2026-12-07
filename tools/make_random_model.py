@@ -1,14 +1,14 @@
 """Create a random-init checkpoint matching an existing model's architecture
 (the random-init floor).
 
-  python make_random_model.py --like hindi_54M --seed 1 --out $CKPT_DIR/random_hindi.pt
+  python -m tools.make_random_model --like hindi_54M --seed 1 --out $CKPT_DIR/random_hindi.pt
 """
 import argparse
 
 import torch
 
-import config as C
-from slm import GPT, GPTConfig
+from src import config as C
+from src.slm import GPT, GPTConfig
 
 
 def main():

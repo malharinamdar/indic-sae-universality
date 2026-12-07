@@ -2,15 +2,15 @@
 tracing of the same tensor (model.transformer.h[L].output). Expected max
 absolute deviation: 0 (or float noise ~1e-6).
 
-  python nnsight_check.py
-  python nnsight_check.py --models hindi_54M random_hindi
+  python -m tools.nnsight_check
+  python -m tools.nnsight_check --models hindi_54M random_hindi
 """
 import argparse
 
 import torch
 
-import config as C
-from slm import load_slm
+from src import config as C
+from src.slm import load_slm
 
 
 def check_model(name, layer, batch_shape, seed, device):

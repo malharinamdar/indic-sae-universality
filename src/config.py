@@ -22,7 +22,7 @@ TOKENIZER_NAME = "sarvamai/sarvam-1"
 
 # ARTIFACT_DIR: layer-3 activation memmaps (large). SAE_CKPT_DIR: SAEs,
 # signatures, RSA json (small). Both env-overridable.
-PROJECT_DIR    = os.path.dirname(os.path.abspath(__file__))
+PROJECT_DIR    = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ARTIFACT_DIR   = os.environ.get("ARTIFACT_DIR", os.path.join(PROJECT_DIR, "artifacts"))
 SAE_CKPT_DIR   = os.environ.get("SAE_CKPT_DIR", os.path.join(PROJECT_DIR, "checkpoints_sae"))
 os.makedirs(ARTIFACT_DIR, exist_ok=True)
